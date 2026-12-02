@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getContent, getUi } from '../lib/content';
+import type { Locale } from '../lib/i18n';
+
+interface Props {
+  locale?: Locale;
+}
+
+const locale = Astro.props.locale ?? 'en';
+const { site } = getContent(locale);
+const ui = getUi(locale);
+const live = ui.live;
+const youtubeUrl = 'https://www.youtube.com/live/dFX-JHK7L_I';
+const embedUrl = 'https://www.youtube-nocookie.com/embed/dFX-JHK7L_I?rel=0';
+---
+
+<BaseLayout
+  title={`${live.pageTitle} · ${site.name}`}
+  description={live.metaDescription.replace('{name}', site.name)}
+  bodyClass="page-live"
+  locale={locale}
+>
+  <section class="az-section az-live">
+    <div class="container az-page-width">
+      <header class="az-live__header">
+        <h1 class="az-page-title">{live.pageTitle}</h1>
+        <p class="az-live__intro">{live.intro}</p>
+      </header>
+
+      <div class="az-live__player">
+        <iframe
+          src={embedUrl}
+          title={live.playerTitle}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin"
+        ></iframe>
+      </div>
+
+      <div class="az-live__actions">
+        <p class="az-live__waiting">{live.waitingNote}</p>
+        <a class="btn btn-outline-dark" href={youtubeUrl} target="_blank" rel="noopener noreferrer">
+          {live.watchOnYoutube}
+        </a>
+      </div>
+
+      <div class="az-live__times">
+        <ul class="az-live__zones">
+          {
+            live.zones.map((zone) => (
+              <li class="az-live__zone">
+                <p class="az-live__place">{zone.place}</p>
+                <p class="az-live__zone-name">{zone.zone}</p>
+                <p class="az-live__ceremony">
+                  <span class="az-live__time">{zone.ceremony}</span>
+                  <span class="az-live__time-label">{live.dateLabel}</span>
+                </p>
+                <p class="az-live__stream">
+                  <span class="az-live__time-label">{live.streamLabel}</span>
+                  <span>{zone.stream}</span>
+                </p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -7,6 +7,10 @@ export default defineConfig({
   },
   adapter: node({ mode: 'standalone' }),
   trailingSlash: 'always',
+  redirects: {
+    '/rsvp': '/live/',
+    '/ru/rsvp': '/ru/live/',
+  },
   build: {
     format: 'directory',
   },

@@ -4,7 +4,7 @@
   "openMenu": "Open menu",
   "menuLabel": "Menu",
   "mainNavLabel": "Main",
-  "metaDescription": "{name} — {date}, {location}. Travel details, weekend schedule, and RSVP.",
+  "metaDescription": "{name} — {date}, {location}. Travel details, weekend schedule, and the ceremony livestream.",
   "faq": {
     "expandAll": "Expand all",
     "collapseAll": "Collapse all",
@@ -31,37 +31,34 @@
     "mapFilterAria": "Filter places on the map",
     "mapAria": "Things to do around Nha Trang"
   },
-  "rsvp": {
-    "pageTitle": "RSVP",
-    "intro": "We can't wait to celebrate with you. Please respond by October 5, 2026.",
-    "metaDescription": "RSVP for {name}'s wedding — December 5, 2026 in Nha Trang, Vietnam.",
-    "firstName": "First name",
-    "lastName": "Last name",
-    "email": "Email",
-    "attendingLegend": "Will you be attending?",
-    "attendingYes": "Yes, I will be there",
-    "attendingNo": "No, I can't make it",
-    "declineMessage": "Optional message",
-    "dietary": "Any food allergies or restrictions?",
-    "joiningLegend": "Will anyone be joining you?",
-    "yes": "Yes",
-    "no": "No",
-    "additionalGuests": "Additional guests",
-    "submit": "Submit RSVP",
-    "guestTitle": "Guest {n}",
-    "guestName": "Name",
-    "guestAge": "Age",
-    "guestAgeSelect": "Select",
-    "guestAgeAdult": "Adult",
-    "guestAgeChild": "Child",
-    "guestAgeInfant": "Infant",
-    "guestDietary": "Food allergies or restrictions",
-    "validationFirstName": "Please enter your first name.",
-    "validationLastName": "Please enter your last name.",
-    "validationEmail": "Please enter your email.",
-    "validationAttending": "Please choose whether you will be attending.",
-    "success": "Thank you! Your RSVP has been received.",
-    "errorGeneric": "Something went wrong. Please try again.",
-    "errorSubmission": "Submission failed"
+  "live": {
+    "pageTitle": "Live Stream",
+    "metaDescription": "Watch {name}'s wedding ceremony live — December 5, 2026 in Nha Trang, Vietnam.",
+    "intro": "If you can't be with us in Nha Trang, watch the ceremony here. We'll open the stream about ten minutes early, so there's a short lead-in before we begin. The ceremony itself is about twenty minutes.",
+    "dateLabel": "Saturday, December 5",
+    "streamLabel": "Stream opens",
+    "zones": [
+      {
+        "place": "Vietnam",
+        "zone": "Indochina Time · UTC+7",
+        "stream": "3:50 pm",
+        "ceremony": "4:00 pm"
+      },
+      {
+        "place": "Moscow",
+        "zone": "Moscow Time · UTC+3",
+        "stream": "11:50 am",
+        "ceremony": "12:00 pm"
+      },
+      {
+        "place": "Arizona",
+        "zone": "Mountain Time · UTC−7",
+        "stream": "1:50 am",
+        "ceremony": "2:00 am"
+      }
+    ],
+    "waitingNote": "Until we go live, the player may show a waiting screen.",
+    "watchOnYoutube": "Watch on YouTube",
+    "playerTitle": "Wedding ceremony livestream"
   }
 }

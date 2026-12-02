@@ -19,8 +19,8 @@ function isActive(href: string) {
   return currentPath === href || currentPath === href.replace(/\/$/, '');
 }
 
-const navLinks = site.nav.filter((item) => !item.href.includes('rsvp'));
-const rsvpItem = site.nav.find((item) => item.href.includes('rsvp'));
+const navLinks = site.nav.filter((item) => !item.href.includes('/live'));
+const liveItem = site.nav.find((item) => item.href.includes('/live'));
 const faqItem = navLinks[navLinks.length - 1];
 const navBeforeSwitcher = navLinks.slice(0, -1);
 ---
@@ -50,16 +50,16 @@ const navBeforeSwitcher = navLinks.slice(0, -1);
 
       <div class="az-mobile-header-actions ms-auto d-md-none">
         {
-          rsvpItem && (
+          liveItem && (
             <a
-              href={rsvpItem.href}
+              href={liveItem.href}
               class:list={[
-                'az-mobile-header-rsvp',
-                isActive(rsvpItem.href) && 'is-active',
+                'az-mobile-header-live',
+                isActive(liveItem.href) && 'is-active',
               ]}
-              aria-current={isActive(rsvpItem.href) ? 'page' : undefined}
+              aria-current={isActive(liveItem.href) ? 'page' : undefined}
             >
-              {rsvpItem.label}
+              {liveItem.label}
             </a>
           )
         }
@@ -109,14 +109,14 @@ const navBeforeSwitcher = navLinks.slice(0, -1);
           }
           <LanguageSwitcher locale={locale} />
           {
-            rsvpItem && (
-              <li class:list={['nav-item', isActive(rsvpItem.href) && 'is-active']}>
+            liveItem && (
+              <li class:list={['nav-item', isActive(liveItem.href) && 'is-active']}>
                 <a
-                  href={rsvpItem.href}
-                  class:list={['nav-link', isActive(rsvpItem.href) && 'active']}
-                  aria-current={isActive(rsvpItem.href) ? 'page' : undefined}
+                  href={liveItem.href}
+                  class:list={['nav-link', isActive(liveItem.href) && 'active']}
+                  aria-current={isActive(liveItem.href) ? 'page' : undefined}
                 >
-                  {rsvpItem.label}
+                  {liveItem.label}
                 </a>
               </li>
             )
@@ -152,14 +152,14 @@ const navBeforeSwitcher = navLinks.slice(0, -1);
             })
           }
           {
-            rsvpItem && (
-              <li class:list={['az-mobile-nav__item', isActive(rsvpItem.href) && 'is-active']}>
+            liveItem && (
+              <li class:list={['az-mobile-nav__item', isActive(liveItem.href) && 'is-active']}>
                 <a
-                  href={rsvpItem.href}
-                  class:list={['az-mobile-nav__link', isActive(rsvpItem.href) && 'is-active']}
-                  aria-current={isActive(rsvpItem.href) ? 'page' : undefined}
+                  href={liveItem.href}
+                  class:list={['az-mobile-nav__link', isActive(liveItem.href) && 'is-active']}
+                  aria-current={isActive(liveItem.href) ? 'page' : undefined}
                 >
-                  {rsvpItem.label}
+                  {liveItem.label}
                 </a>
               </li>
             )

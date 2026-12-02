@@ -145,8 +145,8 @@ html[lang="ru"] strong {
 
 /* Futura PT Bold — match English bold sans (inline links, labels; not UI buttons) */
 html[lang="ru"] :is(
-  .navbar-nav .nav-link.active:not([href*="rsvp"]),
-  .navbar-nav .is-active > .nav-link:not([href*="rsvp"]),
+  .navbar-nav .nav-link.active:not([href*="/live"]),
+  .navbar-nav .is-active > .nav-link:not([href*="/live"]),
   .az-itinerary-page__section--multi-day .az-itinerary-day__eyebrow,
   .az-itinerary-event__external-link,
   .az-travel-callout__title,
@@ -169,8 +169,8 @@ html[lang="ru"] :is(
   .az-faq-gifts__copy-state,
   .az-faq__toggle-all,
   .az-accommodation-pick-card__link,
-  .az-mobile-header-rsvp,
-  .az-nav-menu a.nav-link[href*="rsvp"]
+  .az-mobile-header-live,
+  .az-nav-menu a.nav-link[href*="/live"]
 ) {
   font-family: var(--az-font-sans);
   font-weight: 500;
@@ -186,7 +186,7 @@ html[lang="ru"] .az-home-quick-nav__link {
   font-weight: 400;
 }
 
-html[lang="ru"] .az-nav-menu .nav-link:not([href*="rsvp"]) {
+html[lang="ru"] .az-nav-menu .nav-link:not([href*="/live"]) {
   font-size: 0.86rem;
   letter-spacing: 0.1em;
 }
@@ -424,7 +424,7 @@ h6, .h6, h5, .h5, h4, .h4, h3, .h3, h2, .h2, h1, .h1 {
 }
 
 /* Main nav text links — compact uppercase (RSVP pill unchanged below) */
-.az-nav-menu .nav-link:not([href*="rsvp"]) {
+.az-nav-menu .nav-link:not([href*="/live"]) {
   font-size: 0.94rem;
   font-weight: 400;
   letter-spacing: 0.125em;
@@ -432,11 +432,11 @@ h6, .h6, h5, .h5, h4, .h4, h3, .h3, h2, .h2, h1, .h1 {
 }
 
 /* RSVP in main nav — default pill button, separated from text links */
-.az-nav-menu > li:has(> a[href*="rsvp"]) {
+.az-nav-menu > li:has(> a[href*="/live"]) {
   margin-left: 1.5rem;
 }
 
-.az-nav-menu a.nav-link[href*="rsvp"] {
+.az-nav-menu a.nav-link[href*="/live"] {
   display: inline-block;
   padding: 0.65rem 1.75rem;
   border: 1.5px solid var(--az-nav-rsvp-border);
@@ -451,19 +451,19 @@ h6, .h6, h5, .h5, h4, .h4, h3, .h3, h2, .h2, h1, .h1 {
   transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
 }
 
-.az-nav-menu a.nav-link[href*="rsvp"]::after {
+.az-nav-menu a.nav-link[href*="/live"]::after {
   display: none;
 }
 
-.az-nav-menu a.nav-link[href*="rsvp"]:hover,
-.az-nav-menu a.nav-link[href*="rsvp"]:focus {
+.az-nav-menu a.nav-link[href*="/live"]:hover,
+.az-nav-menu a.nav-link[href*="/live"]:focus {
   background: rgb(var(--az-button-rgb) / 0.08) !important;
   border-color: var(--az-nav-rsvp-hover) !important;
   color: var(--az-nav-rsvp-hover) !important;
 }
 
-.az-nav-menu > li.is-active > a.nav-link[href*="rsvp"],
-.az-nav-menu a.nav-link[href*="rsvp"].active {
+.az-nav-menu > li.is-active > a.nav-link[href*="/live"],
+.az-nav-menu a.nav-link[href*="/live"].active {
   font-family: var(--az-font-sans);
   font-weight: 500;
 }
@@ -595,7 +595,7 @@ h6, .h6, h5, .h5, h4, .h4, h3, .h3, h2, .h2, h1, .h1 {
     flex-shrink: 0;
   }
 
-  .az-mobile-header-rsvp {
+  .az-mobile-header-live {
     display: inline-block;
     padding: 0.5rem 1.25rem;
     border: 1.5px solid var(--az-nav-rsvp-border);
@@ -612,20 +612,20 @@ h6, .h6, h5, .h5, h4, .h4, h3, .h3, h2, .h2, h1, .h1 {
     transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
   }
 
-  .az-mobile-header-rsvp:hover,
-  .az-mobile-header-rsvp:focus-visible {
+  .az-mobile-header-live:hover,
+  .az-mobile-header-live:focus-visible {
     background: rgb(var(--az-button-rgb) / 0.08);
     border-color: var(--az-nav-rsvp-hover);
     color: var(--az-nav-rsvp-hover);
   }
 
-  body.az-mobile-nav-open #header.az-nav-over-dark .az-mobile-header-rsvp {
+  body.az-mobile-nav-open #header.az-nav-over-dark .az-mobile-header-live {
     color: var(--az-button) !important;
     border-color: var(--az-button);
   }
 
-  body.az-mobile-nav-open #header.az-nav-over-dark .az-mobile-header-rsvp:hover,
-  body.az-mobile-nav-open #header.az-nav-over-dark .az-mobile-header-rsvp:focus-visible {
+  body.az-mobile-nav-open #header.az-nav-over-dark .az-mobile-header-live:hover,
+  body.az-mobile-nav-open #header.az-nav-over-dark .az-mobile-header-live:focus-visible {
     color: var(--az-button-hover) !important;
     border-color: var(--az-button-hover);
     background: rgb(var(--az-button-rgb) / 0.08);
@@ -771,8 +771,8 @@ h6, .h6, h5, .h5, h4, .h4, h3, .h3, h2, .h2, h1, .h1 {
   color: var(--az-nav-link-hover);
 }
 
-.navbar-nav .nav-link.active:not([href*="rsvp"]),
-.navbar-nav .is-active > .nav-link:not([href*="rsvp"]) {
+.navbar-nav .nav-link.active:not([href*="/live"]),
+.navbar-nav .is-active > .nav-link:not([href*="/live"]) {
   font-weight: 700;
   color: var(--az-nav-link-active);
 }
@@ -1359,8 +1359,8 @@ body.home #footer.az-footer {
   border-color: var(--az-nav-toggler-border);
 }
 
-#header.az-nav-over-dark .az-nav-menu a.nav-link[href*='rsvp']:hover,
-#header.az-nav-over-dark .az-nav-menu a.nav-link[href*='rsvp']:focus {
+#header.az-nav-over-dark .az-nav-menu a.nav-link[href*='/live']:hover,
+#header.az-nav-over-dark .az-nav-menu a.nav-link[href*='/live']:focus {
   background: rgb(255 255 255 / 0.12) !important;
 }
 
@@ -1370,13 +1370,13 @@ body.home #footer.az-footer {
     color: #fff;
   }
 
-  #header.az-nav-over-dark .az-mobile-header-rsvp {
+  #header.az-nav-over-dark .az-mobile-header-live {
     color: #fff !important;
     border-color: var(--az-nav-rsvp-border);
   }
 
-  #header.az-nav-over-dark .az-mobile-header-rsvp:hover,
-  #header.az-nav-over-dark .az-mobile-header-rsvp:focus-visible {
+  #header.az-nav-over-dark .az-mobile-header-live:hover,
+  #header.az-nav-over-dark .az-mobile-header-live:focus-visible {
     color: var(--az-nav-rsvp-hover) !important;
     border-color: var(--az-nav-rsvp-hover);
     background: rgb(255 255 255 / 0.12);
@@ -5115,5 +5115,148 @@ body.page-rsvp .az-rsvp-section {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 1rem 2.75rem;
+  }
+}
+
+/* ================================
+   Live stream
+================================ */
+
+.az-live__header {
+  max-width: 44rem;
+}
+
+.az-live__intro {
+  margin: 0;
+  max-width: 40rem;
+  color: var(--az-text);
+  font-size: 1.2rem;
+  line-height: 1.55;
+}
+
+.az-live__player {
+  position: relative;
+  width: 100%;
+  margin-top: clamp(1.75rem, 3.5vw, 2.75rem);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 0.4rem;
+  background: var(--az-heading);
+}
+
+.az-live__player iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.az-live__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem 1.5rem;
+  margin-top: 1rem;
+}
+
+.az-live__waiting {
+  margin: 0;
+  color: var(--az-text-soft);
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.az-live__times {
+  margin-top: clamp(2.75rem, 5vw, 4rem);
+}
+
+html[lang="ru"] .az-live__time-label {
+  letter-spacing: 0.03em;
+  text-transform: none;
+}
+
+.az-live__zones {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.az-live__zone {
+  margin: 0;
+  padding: 1.35rem 1.25rem 1.15rem;
+  border: 1px solid var(--az-card-light-border);
+  border-radius: var(--az-radius-card);
+  background: var(--az-card-light-bg);
+  box-shadow: var(--az-card-light-shadow);
+}
+
+.az-live__place {
+  margin: 0;
+  color: var(--az-heading);
+  font-family: var(--az-font-heading);
+  font-size: 1.7rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.az-live__zone-name {
+  margin: 0.4rem 0 1.15rem;
+  color: var(--az-text-soft);
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+.az-live__ceremony,
+.az-live__stream {
+  margin: 0;
+}
+
+.az-live__time {
+  display: block;
+  color: var(--az-heading);
+  font-family: var(--az-font-heading);
+  font-size: clamp(2rem, 2.6vw, 2.45rem);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.az-live__time-label {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--az-text-soft);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.az-live__stream {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid color-mix(in srgb, var(--az-border) 70%, transparent);
+  color: var(--az-text);
+  font-size: 1rem;
+}
+
+.az-live__stream .az-live__time-label {
+  margin-top: 0;
+}
+
+@media (max-width: 767.98px) {
+  .az-live__zones {
+    grid-template-columns: 1fr;
+  }
+
+  .az-live__actions {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
