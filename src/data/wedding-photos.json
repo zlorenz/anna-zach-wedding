@@ -329,6 +329,15 @@
           "name": "anna-and-zach-wedding-53.webp"
         },
         {
+          "type": "video",
+          "id": "firstDanceV",
+          "file": "videos/wedding/first-dance-v.mp4",
+          "poster": "videos/wedding/first-dance-v.jpg",
+          "width": 1080,
+          "height": 1620,
+          "name": "first-dance-v.mp4"
+        },
+        {
           "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-54.webp",
           "width": 1800,
           "height": 1200,
@@ -345,6 +354,15 @@
           "width": 1423,
           "height": 1800,
           "name": "anna-and-zach-wedding-56.webp"
+        },
+        {
+          "type": "video",
+          "id": "firstDanceH",
+          "file": "videos/wedding/first-dance-h.mp4",
+          "poster": "videos/wedding/first-dance-h.jpg",
+          "width": 1920,
+          "height": 1080,
+          "name": "first-dance-h.mp4"
         },
         {
           "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-57.webp",
@@ -410,19 +428,19 @@
           "name": "flower-toss.mp4"
         },
         {
-          "type": "video",
-          "id": "flowerTossH",
-          "file": "videos/wedding/flower-toss-h.mp4",
-          "poster": "videos/wedding/flower-toss-h.jpg",
-          "width": 1920,
-          "height": 1080,
-          "name": "flower-toss-h.mp4"
-        },
-        {
           "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-65.webp",
           "width": 1591,
           "height": 1800,
           "name": "anna-and-zach-wedding-65.webp"
+        },
+        {
+          "type": "video",
+          "id": "bridesmaidGames",
+          "file": "videos/wedding/bridesmaid-games.mp4",
+          "poster": "videos/wedding/bridesmaid-games.jpg",
+          "width": 1920,
+          "height": 1080,
+          "name": "bridesmaid-games.mp4"
         },
         {
           "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-66A.webp",
