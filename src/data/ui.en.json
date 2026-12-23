@@ -31,6 +31,30 @@
     "mapFilterAria": "Filter places on the map",
     "mapAria": "Things to do around Nha Trang"
   },
+  "photos": {
+    "pageTitle": "Guest Photos",
+    "metaDescription": "Guest photos and videos from {name}'s celebration in Nha Trang.",
+    "lightboxLabel": "Photo and video viewer",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "sections": {
+      "rehearsalDinner": "Before and After",
+      "arrivalsCeremony": "Arrivals and Ceremony",
+      "cocktailHour": "Cocktail Hour",
+      "receptionDinner": "Reception Dinner"
+    },
+    "videos": {
+      "preWeddingCall": "Pre-wedding call",
+      "ceremonyVows": "Ceremony vows",
+      "ceremonyKiss": "Ceremony kiss",
+      "cocktailHour": "Cocktail hour",
+      "brunch": "Brunch",
+      "brunchH1": "Brunch",
+      "brunchH2": "Brunch",
+      "brunch2": "Brunch"
+    }
+  },
   "live": {
     "pageTitle": "Live Stream",
     "metaDescription": "Watch {name}'s wedding ceremony live — December 5, 2026 in Nha Trang, Vietnam.",

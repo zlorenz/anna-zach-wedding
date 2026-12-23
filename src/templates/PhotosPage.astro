@@ -1,0 +1,152 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getContent, getUi } from '../lib/content';
+import { assetUrl } from '../lib/photos';
+import weddingPhotos from '../data/wedding-photos.json';
+import type { Locale } from '../lib/i18n';
+
+interface Props {
+  locale?: Locale;
+}
+
+type GallerySource = {
+  type?: string;
+  id?: string;
+  file: string;
+  poster?: string;
+  width: number;
+  height: number;
+  name: string;
+};
+
+const locale = Astro.props.locale ?? 'en';
+const { site } = getContent(locale);
+const ui = getUi(locale);
+const photosUi = ui.photos;
+
+let galleryIndex = 0;
+const sections = weddingPhotos.sections.map((section) => {
+  const title = photosUi.sections[section.id as keyof typeof photosUi.sections];
+  const sourceItems = ((section as { items?: GallerySource[]; photos?: GallerySource[] }).items ??
+    section.photos) as GallerySource[];
+
+  return {
+    id: section.id,
+    title,
+    items: sourceItems.map((item) => {
+      const isVideo = item.type === 'video';
+      const videoTitle =
+        isVideo && item.id
+          ? photosUi.videos[item.id as keyof typeof photosUi.videos]
+          : '';
+      return {
+        ...item,
+        type: isVideo ? 'video' : 'photo',
+        url: assetUrl(item.file),
+        posterUrl: item.poster ? assetUrl(item.poster) : '',
+        alt: isVideo ? `${videoTitle} — ${site.name}` : `${title} — ${site.name}`,
+        galleryIndex: galleryIndex++,
+      };
+    }),
+  };
+});
+
+const galleryItems = sections.flatMap((section) =>
+  section.items.map((item) => ({
+    type: item.type,
+    src: item.url,
+    poster: item.posterUrl,
+    alt: item.alt,
+  }))
+);
+---
+
+<BaseLayout
+  title={`${photosUi.pageTitle} · ${site.name}`}
+  description={photosUi.metaDescription.replace('{name}', site.name)}
+  bodyClass="page-photos"
+  navOverDark={true}
+  locale={locale}
+>
+  <section class="az-section az-section--dark az-photos" aria-labelledby="az-photos-heading">
+    <div class="container az-photos__inner">
+      <h1 id="az-photos-heading" class="az-photos__title">{photosUi.pageTitle}</h1>
+
+      {
+        sections.map((section) => (
+          <div class="az-photos-group">
+            <header class="az-photos-group__heading">
+              <span class="az-photos-group__rule" aria-hidden="true"></span>
+              <h2 class="az-photos-group__title">{section.title}</h2>
+              <span class="az-photos-group__rule" aria-hidden="true"></span>
+            </header>
+
+            <div class="az-photos-masonry" data-az-photos-masonry>
+              {section.items.map((item) => (
+                <button
+                  type="button"
+                  class:list={['az-photos-masonry__item', item.type === 'video' && 'az-photos-masonry__item--video']}
+                  data-az-photos-open={item.galleryIndex}
+                  aria-label={item.alt}
+                >
+                  {item.type === 'video' ? (
+                    <video
+                      data-az-photos-video
+                      muted
+                      playsinline
+                      loop
+                      preload="metadata"
+                      poster={item.posterUrl}
+                      width={item.width}
+                      height={item.height}
+                      disablepictureinpicture
+                      aria-hidden="true"
+                    >
+                      <source src={item.url} type="video/mp4" />
+                    </video>
+                  ) : (
+                    <img
+                      src={item.url}
+                      alt={item.alt}
+                      width={item.width}
+                      height={item.height}
+                      loading={item.galleryIndex < 6 ? 'eager' : 'lazy'}
+                      decoding="async"
+                    />
+                  )}
+                </button>
+              ))}
+            </div>
+          </div>
+        ))
+      }
+    </div>
+
+    <div
+      class="az-photos-lightbox"
+      data-az-photos-lightbox
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-label={photosUi.lightboxLabel}
+    >
+      <script type="application/json" data-az-photos-data set:html={JSON.stringify(galleryItems)} />
+      <button type="button" class="az-photos-lightbox__backdrop" data-az-lightbox-close aria-label={photosUi.close}></button>
+      <div class="az-photos-lightbox__panel">
+        <button type="button" class="az-photos-lightbox__close" data-az-lightbox-close aria-label={photosUi.close}>×</button>
+        <button type="button" class="az-photos-lightbox__nav az-photos-lightbox__nav--prev" data-az-lightbox-prev aria-label={photosUi.previous}>‹</button>
+        <button type="button" class="az-photos-lightbox__nav az-photos-lightbox__nav--next" data-az-lightbox-next aria-label={photosUi.next}>›</button>
+        <img class="az-photos-lightbox__img" data-az-lightbox-img alt="" />
+        <video
+          class="az-photos-lightbox__video"
+          data-az-lightbox-video
+          controls
+          playsinline
+          hidden
+        ></video>
+      </div>
+    </div>
+  </section>
+
+  <script slot="scripts" src="/assets/js/photos-gallery.js" defer></script>
+</BaseLayout>

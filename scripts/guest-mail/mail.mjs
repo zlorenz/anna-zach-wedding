@@ -69,18 +69,19 @@ export function fromAddress() {
 
 export function loadKit(outDir) {
   const subjects = readFileSync(resolve(outDir, 'subjects.txt'), 'utf8');
-  return {
-    en: {
-      html: readFileSync(resolve(outDir, 'reminder_en.html'), 'utf8'),
-      text: readFileSync(resolve(outDir, 'reminder_en.txt'), 'utf8'),
-      subject: subjectFor(subjects, 'EN'),
-    },
-    ru: {
-      html: readFileSync(resolve(outDir, 'reminder_ru.html'), 'utf8'),
-      text: readFileSync(resolve(outDir, 'reminder_ru.txt'), 'utf8'),
-      subject: subjectFor(subjects, 'RU'),
-    },
-  };
+  const kit = {};
+  for (const lang of ['en', 'ru']) {
+    const htmlPath = resolve(outDir, `reminder_${lang}.html`);
+    const textPath = resolve(outDir, `reminder_${lang}.txt`);
+    if (!existsSync(htmlPath) || !existsSync(textPath)) continue;
+    kit[lang] = {
+      html: readFileSync(htmlPath, 'utf8'),
+      text: readFileSync(textPath, 'utf8'),
+      subject: subjectFor(subjects, lang.toUpperCase()),
+    };
+  }
+  if (!kit.en) throw new Error(`No English templates in ${outDir}`);
+  return kit;
 }
 
 export function renderReminder(kit, { lang, firstName, guestCount }) {

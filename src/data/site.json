@@ -9,7 +9,7 @@
     { "href": "/itinerary/", "label": "Itinerary" },
     { "href": "/travel/", "label": "Travel" },
     { "href": "/accomodation/", "label": "Accomodation" },
-    { "href": "/things-to-do/", "label": "Things to Do" },
+    { "href": "/photos/", "label": "Photos" },
     { "href": "/faq/", "label": "FAQ" },
     { "href": "/live/", "label": "Watch Live" }
   ],

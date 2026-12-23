@@ -1,0 +1,544 @@
+{
+  "sections": [
+    {
+      "id": "rehearsalDinner",
+      "slug": "rehearsal-dinner-and-pre-wedding",
+      "photos": [
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-1.webp",
+          "width": 1286,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-1.webp"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2.webp",
+          "width": 1132,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-2.webp"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2A.webp",
+          "width": 1800,
+          "height": 1277,
+          "name": "anna-and-zach-wedding-2A.webp"
+        },
+        {
+          "type": "video",
+          "id": "brunchH1",
+          "file": "videos/wedding/brunch-h1.mp4",
+          "poster": "videos/wedding/brunch-h1.jpg",
+          "width": 1920,
+          "height": 1080,
+          "name": "brunch-h1.mp4"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2B.webp",
+          "width": 1800,
+          "height": 1446,
+          "name": "anna-and-zach-wedding-2B.webp"
+        },
+        {
+          "type": "video",
+          "id": "brunch",
+          "file": "videos/wedding/brunch-1.mp4",
+          "poster": "videos/wedding/brunch-1.jpg",
+          "width": 1080,
+          "height": 1650,
+          "name": "brunch-1.mp4"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2C.webp",
+          "width": 1800,
+          "height": 1484,
+          "name": "anna-and-zach-wedding-2C.webp"
+        },
+        {
+          "type": "video",
+          "id": "brunchH2",
+          "file": "videos/wedding/brunch-h2.mp4",
+          "poster": "videos/wedding/brunch-h2.jpg",
+          "width": 1920,
+          "height": 1080,
+          "name": "brunch-h2.mp4"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-3.webp",
+          "width": 1394,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-3.webp"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-4.webp",
+          "width": 1800,
+          "height": 1350,
+          "name": "anna-and-zach-wedding-4.webp"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-5.webp",
+          "width": 1800,
+          "height": 1410,
+          "name": "anna-and-zach-wedding-5.webp"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-6.webp",
+          "width": 1800,
+          "height": 1320,
+          "name": "anna-and-zach-wedding-6.webp"
+        },
+        {
+          "type": "video",
+          "id": "brunch2",
+          "file": "videos/wedding/brunch-2.mp4",
+          "poster": "videos/wedding/brunch-2.jpg",
+          "width": 1080,
+          "height": 1440,
+          "name": "brunch-2.mp4"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-7.webp",
+          "width": 1226,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-7.webp"
+        }
+      ]
+    },
+    {
+      "id": "arrivalsCeremony",
+      "slug": "arrivals-and-ceremony",
+      "photos": [
+        {
+          "file": "photos/wedding/arrivals-and-ceremony/anna-and-zach-wedding-8.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-8.webp"
+        },
+        {
+          "file": "photos/wedding/arrivals-and-ceremony/anna-and-zach-wedding-9.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-9.webp"
+        },
+        {
+          "file": "photos/wedding/arrivals-and-ceremony/anna-and-zach-wedding-10.webp",
+          "width": 1466,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-10.webp"
+        },
+        {
+          "type": "video",
+          "id": "preWeddingCall",
+          "file": "videos/wedding/pre-wedding-call.mp4",
+          "poster": "videos/wedding/pre-wedding-call.jpg",
+          "width": 1080,
+          "height": 1350,
+          "name": "pre-wedding-call.mp4"
+        },
+        {
+          "file": "photos/wedding/arrivals-and-ceremony/anna-and-zach-wedding-11.webp",
+          "width": 1800,
+          "height": 1309,
+          "name": "anna-and-zach-wedding-11.webp"
+        },
+        {
+          "file": "photos/wedding/arrivals-and-ceremony/anna-and-zach-wedding-12.webp",
+          "width": 1800,
+          "height": 1350,
+          "name": "anna-and-zach-wedding-12.webp"
+        },
+        {
+          "file": "photos/wedding/arrivals-and-ceremony/anna-and-zach-wedding-13.webp",
+          "width": 1350,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-13.webp"
+        },
+        {
+          "file": "photos/wedding/arrivals-and-ceremony/anna-and-zach-wedding-14.webp",
+          "width": 1800,
+          "height": 1196,
+          "name": "anna-and-zach-wedding-14.webp"
+        },
+        {
+          "file": "photos/wedding/arrivals-and-ceremony/anna-and-zach-wedding-15.webp",
+          "width": 1669,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-15.webp"
+        },
+        {
+          "type": "video",
+          "id": "ceremonyVows",
+          "file": "videos/wedding/ceremony-vows.mp4",
+          "poster": "videos/wedding/ceremony-vows.jpg",
+          "width": 1080,
+          "height": 1350,
+          "name": "ceremony-vows.mp4"
+        },
+        {
+          "type": "video",
+          "id": "ceremonyKiss",
+          "file": "videos/wedding/ceremony-kiss.mp4",
+          "poster": "videos/wedding/ceremony-kiss.jpg",
+          "width": 1080,
+          "height": 1440,
+          "name": "ceremony-kiss.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cocktailHour",
+      "slug": "cocktail-hour",
+      "photos": [
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-16.webp",
+          "width": 1542,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-16.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-17.webp",
+          "width": 1474,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-17.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-18.webp",
+          "width": 1200,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-18.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-19.webp",
+          "width": 854,
+          "height": 1170,
+          "name": "anna-and-zach-wedding-19.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-20.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-20.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-21.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-21.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-22.webp",
+          "width": 1280,
+          "height": 854,
+          "name": "anna-and-zach-wedding-22.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-23.webp",
+          "width": 854,
+          "height": 1179,
+          "name": "anna-and-zach-wedding-23.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-24.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-24.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-25.webp",
+          "width": 854,
+          "height": 1231,
+          "name": "anna-and-zach-wedding-25.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-26.webp",
+          "width": 854,
+          "height": 1280,
+          "name": "anna-and-zach-wedding-26.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-27.webp",
+          "width": 854,
+          "height": 1120,
+          "name": "anna-and-zach-wedding-27.webp"
+        },
+        {
+          "type": "video",
+          "id": "cocktailHour",
+          "file": "videos/wedding/cocktail-hour.mp4",
+          "poster": "videos/wedding/cocktail-hour.jpg",
+          "width": 1080,
+          "height": 1650,
+          "name": "cocktail-hour.mp4"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-28.webp",
+          "width": 1229,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-28.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-29.webp",
+          "width": 1200,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-29.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-30.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-30.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-31.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-31.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-32.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-32.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-33.webp",
+          "width": 854,
+          "height": 1204,
+          "name": "anna-and-zach-wedding-33.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-34.webp",
+          "width": 1059,
+          "height": 854,
+          "name": "anna-and-zach-wedding-34.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-35.webp",
+          "width": 854,
+          "height": 1250,
+          "name": "anna-and-zach-wedding-35.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-36.webp",
+          "width": 811,
+          "height": 1095,
+          "name": "anna-and-zach-wedding-36.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-37.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-37.webp"
+        },
+        {
+          "file": "photos/wedding/cocktail-hour/anna-and-zach-wedding-38.webp",
+          "width": 1550,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-38.webp"
+        }
+      ]
+    },
+    {
+      "id": "receptionDinner",
+      "slug": "reception-dinner",
+      "photos": [
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-39.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-39.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-40.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-40.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-41.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-41.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-42.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-42.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-43.webp",
+          "width": 1200,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-43.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-44.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-44.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-45.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-45.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-46.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-46.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-47.webp",
+          "width": 828,
+          "height": 1104,
+          "name": "anna-and-zach-wedding-47.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-48.webp",
+          "width": 1800,
+          "height": 1350,
+          "name": "anna-and-zach-wedding-48.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-49.webp",
+          "width": 1320,
+          "height": 1796,
+          "name": "anna-and-zach-wedding-49.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-50.webp",
+          "width": 1800,
+          "height": 1328,
+          "name": "anna-and-zach-wedding-50.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-51.webp",
+          "width": 1800,
+          "height": 1463,
+          "name": "anna-and-zach-wedding-51.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-52.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-52.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-53.webp",
+          "width": 1800,
+          "height": 1081,
+          "name": "anna-and-zach-wedding-53.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-54.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-54.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-55.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-55.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-56.webp",
+          "width": 1423,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-56.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-57.webp",
+          "width": 1800,
+          "height": 1063,
+          "name": "anna-and-zach-wedding-57.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-58.webp",
+          "width": 1453,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-58.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-58A.webp",
+          "width": 1280,
+          "height": 822,
+          "name": "anna-and-zach-wedding-58A.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-59.webp",
+          "width": 1800,
+          "height": 1313,
+          "name": "anna-and-zach-wedding-59.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-60.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-60.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-61.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-61.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-62.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-62.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-63.webp",
+          "width": 1800,
+          "height": 1200,
+          "name": "anna-and-zach-wedding-63.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-64.webp",
+          "width": 1642,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-64.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-65.webp",
+          "width": 1591,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-65.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-66.webp",
+          "width": 854,
+          "height": 1067,
+          "name": "anna-and-zach-wedding-66.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-67.webp",
+          "width": 854,
+          "height": 1067,
+          "name": "anna-and-zach-wedding-67.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-68.webp",
+          "width": 854,
+          "height": 1067,
+          "name": "anna-and-zach-wedding-68.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-69.webp",
+          "width": 1486,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-69.webp"
+        },
+        {
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-70.webp",
+          "width": 854,
+          "height": 1107,
+          "name": "anna-and-zach-wedding-70.webp"
+        }
+      ]
+    }
+  ]
+}

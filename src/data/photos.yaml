@@ -1,15 +1,15 @@
 # Image slots — change `file` paths to swap photos site-wide.
-# Engagement library: public/assets/photos/engagement/ (all Anna & Zach session JPGs)
+# Engagement library: public/assets/photos/engagement/ (all Anna & Zach session WebP files)
 # Brand logos: public/assets/brand/
 
 slots:
   home.heroBackground:
-    file: photos/engagement/20260404-NS-AZ-5222.jpg
+    file: photos/engagement/20260404-NS-AZ-5222.webp
     alt: Anna and Zach
 
   # Home hero on viewports ≤768px — set a portrait-friendly crop; leave file empty to reuse desktop
   home.heroBackgroundMobile:
-    file: photos/engagement/20260404-NS-AZ-5164.jpg
+    file: photos/engagement/20260404-NS-AZ-5164.webp
     alt: Anna and Zach
 
   home.heroWordmark:
@@ -17,61 +17,61 @@ slots:
     alt: Anna & Zach
 
   travel.triptychLeft:
-    file: photos/engagement/20260404-NS-AZ-5398.jpg
+    file: photos/engagement/20260404-NS-AZ-5398.webp
     alt: ""
 
   travel.triptychCenter:
-    file: photos/engagement/20260404-NS-AZ-5848.jpg
+    file: photos/engagement/20260404-NS-AZ-5848.webp
     alt: ""
 
   travel.triptychRight:
-    file: photos/engagement/20260404-NS-AZ-5689.jpg
+    file: photos/engagement/20260404-NS-AZ-5689.webp
     alt: ""
 
   # Travel top triptych on phones (≤991px) — left + right only; omit `file` to reuse desktop
   travel.triptychLeftMobile:
-    file: photos/engagement/20260404-NS-AZ-5909.jpg
+    file: photos/engagement/20260404-NS-AZ-5909.webp
     alt: ""
 
   travel.triptychRightMobile:
-    file: photos/engagement/20260404-NS-AZ-5926.jpg
+    file: photos/engagement/20260404-NS-AZ-5926.webp
     alt: ""
 
   travel.offsetSmall:
-    file: photos/engagement/20260404-NS-AZ-5591.jpg
+    file: photos/engagement/20260404-NS-AZ-5591.webp
     alt: ""
 
   travel.offsetLarge:
-    file: photos/engagement/20260404-NS-AZ-5419.jpg
+    file: photos/engagement/20260404-NS-AZ-5419.webp
     alt: ""
 
   # Travel offset divider on phones (≤991px) — single image; omit `file` to reuse offsetLarge
   travel.offsetMobile:
-    file: photos/engagement/20260404-NS-AZ-5629.jpg
+    file: photos/engagement/20260404-NS-AZ-5629.webp
     alt: ""
 
   accommodation.dividerLeft:
-    file: photos/engagement/20260404-NS-AZ-5788.jpg
+    file: photos/engagement/20260404-NS-AZ-5788.webp
     alt: ""
 
   accommodation.dividerCenter:
-    file: photos/engagement/20260404-NS-AZ-5721.jpg
+    file: photos/engagement/20260404-NS-AZ-5721.webp
     alt: ""
 
   accommodation.dividerRight:
-    file: photos/engagement/20260404-NS-AZ-5763.jpg
+    file: photos/engagement/20260404-NS-AZ-5763.webp
     alt: ""
 
   itinerary.dividerLeft:
-    file: photos/engagement/20260404-NS-AZ-5349.jpg
+    file: photos/engagement/20260404-NS-AZ-5349.webp
     alt: ""
 
   itinerary.dividerCenter:
-    file: photos/engagement/20260404-NS-AZ-5962.jpg
+    file: photos/engagement/20260404-NS-AZ-5962.webp
     alt: ""
 
   itinerary.dividerRight:
-    file: photos/engagement/20260404-NS-AZ-5637.jpg
+    file: photos/engagement/20260404-NS-AZ-5637.webp
     alt: ""
 
 brand:

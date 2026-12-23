@@ -5260,3 +5260,311 @@ html[lang="ru"] .az-live__time-label {
     flex-direction: column;
   }
 }
+
+/* ================================
+   Photos page — full dark gallery
+================================ */
+
+body.page-photos {
+  background: var(--az-heading);
+  color: var(--az-surface-alt);
+}
+
+body.page-photos #az-main {
+  background: var(--az-heading);
+}
+
+body.page-photos .az-back-to-top {
+  background: color-mix(in srgb, var(--az-heading) 70%, black);
+  color: var(--az-surface);
+  border-color: rgb(254 252 250 / 0.45);
+}
+
+body.page-photos .az-back-to-top:hover,
+body.page-photos .az-back-to-top:focus-visible {
+  background: var(--az-surface);
+  color: var(--az-heading);
+  border-color: var(--az-surface);
+}
+
+.az-photos.az-section--dark {
+  background: var(--az-heading);
+  color: var(--az-surface-alt);
+  padding-bottom: clamp(4.5rem, 8vw, 7rem);
+}
+
+.az-photos__inner {
+  max-width: 78rem;
+}
+
+.az-photos__title {
+  margin: 0 0 clamp(2.25rem, 4vw, 3.25rem);
+  color: var(--az-surface);
+  font-family: var(--az-font-heading);
+  font-size: clamp(2.2rem, 4.6vw, 3.6rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.az-photos-group + .az-photos-group {
+  margin-top: clamp(3rem, 6vw, 4.75rem);
+}
+
+.az-photos-group__heading {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  margin: 0 0 1.5rem;
+}
+
+.az-photos-group__rule {
+  flex: 1 1 auto;
+  height: 1px;
+  background: rgb(254 252 250 / 0.28);
+}
+
+.az-photos-group__title {
+  flex: 0 1 auto;
+  margin: 0;
+  color: var(--az-surface);
+  font-family: var(--az-font-sans);
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  line-height: 1.35;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.az-photos-masonry {
+  columns: 3;
+  column-gap: 0.7rem;
+}
+
+.az-photos-masonry.is-ready {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  columns: auto;
+}
+
+.az-photos-masonry:not(.is-ready) .az-photos-masonry__item {
+  margin-bottom: 0.7rem;
+  break-inside: avoid;
+}
+
+.az-photos-masonry__col {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.az-photos-masonry__item {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: color-mix(in srgb, var(--az-heading) 82%, black);
+  cursor: zoom-in;
+}
+
+.az-photos-masonry__item img,
+.az-photos-masonry__item video {
+  display: block;
+  width: 100%;
+  height: auto;
+  vertical-align: middle;
+  pointer-events: none;
+  transition: transform 420ms ease, filter 420ms ease;
+}
+
+.az-photos-masonry__item:hover img,
+.az-photos-masonry__item:focus-visible img,
+.az-photos-masonry__item:hover video,
+.az-photos-masonry__item:focus-visible video {
+  transform: scale(1.025);
+  filter: brightness(1.04);
+}
+
+.az-photos-masonry__item:focus-visible {
+  outline: 2px solid var(--az-accent);
+  outline-offset: 3px;
+}
+
+html[lang="ru"] .az-photos__title {
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-weight: 600;
+}
+
+html[lang="ru"] .az-photos-group__title {
+  letter-spacing: 0.12em;
+}
+
+body.az-photos-lightbox-open {
+  overflow: hidden;
+}
+
+.az-photos-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1080;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.az-photos-lightbox[hidden] {
+  display: none;
+}
+
+.az-photos-lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: rgb(18 14 12 / 0.92);
+  cursor: zoom-out;
+}
+
+.az-photos-lightbox__panel {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(96vw, 78rem);
+  height: min(92vh, 56rem);
+  pointer-events: none;
+}
+
+.az-photos-lightbox__img,
+.az-photos-lightbox__video {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  pointer-events: auto;
+  box-shadow: 0 1.5rem 3.5rem rgb(0 0 0 / 0.35);
+}
+
+.az-photos-lightbox__img[hidden],
+.az-photos-lightbox__video[hidden] {
+  display: none;
+}
+
+.az-photos-lightbox__video {
+  background: #000;
+}
+
+.az-photos-lightbox__close,
+.az-photos-lightbox__nav {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--az-surface);
+  pointer-events: auto;
+  cursor: pointer;
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+.az-photos-lightbox__close {
+  top: 0;
+  right: 0;
+  width: 2.6rem;
+  height: 2.6rem;
+  font-size: 1.85rem;
+  line-height: 1;
+}
+
+.az-photos-lightbox__nav {
+  top: 50%;
+  width: 2.6rem;
+  height: 2.6rem;
+  font-size: 2.15rem;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.az-photos-lightbox__nav--prev {
+  left: 0;
+}
+
+.az-photos-lightbox__nav--next {
+  right: 0;
+}
+
+.az-photos-lightbox__close:hover {
+  transform: scale(1.18);
+}
+
+.az-photos-lightbox__nav:hover {
+  transform: translateY(-50%) scale(1.18);
+}
+
+.az-photos-lightbox__close:focus-visible,
+.az-photos-lightbox__nav:focus-visible {
+  outline: 1px solid rgb(254 252 250 / 0.55);
+  outline-offset: 4px;
+}
+
+@media (max-width: 991.98px) {
+  .az-photos-masonry:not(.is-ready) {
+    columns: 2;
+  }
+}
+
+@media (max-width: 639.98px) {
+  .az-photos-masonry:not(.is-ready) {
+    columns: 1;
+  }
+
+  .az-photos-masonry.is-ready,
+  .az-photos-masonry__col {
+    gap: 0.55rem;
+  }
+
+  .az-photos-group__heading {
+    gap: 0.75rem;
+  }
+
+  .az-photos-group__title {
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+  }
+
+  .az-photos-lightbox__nav--prev {
+    left: 0.35rem;
+  }
+
+  .az-photos-lightbox__nav--next {
+    right: 0.35rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .az-photos-masonry__item img,
+  .az-photos-masonry__item video,
+  .az-photos-lightbox__close,
+  .az-photos-lightbox__nav {
+    transition: none;
+  }
+
+  .az-photos-lightbox__close:hover {
+    transform: none;
+  }
+
+  .az-photos-lightbox__nav:hover {
+    transform: translateY(-50%);
+  }
+}

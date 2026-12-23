@@ -13,6 +13,8 @@ interface Props {
   description?: string;
   bodyClass?: string;
   isHome?: boolean;
+  /** Start the navbar in light-on-dark chrome (hero, full-page dark themes) */
+  navOverDark?: boolean;
   /** Load Google Maps JS API (requires PUBLIC_GOOGLE_MAPS_API_KEY) */
   mapsApi?: boolean;
   /** Global callback defined by page map script, e.g. azTravelMapInit */
@@ -32,6 +34,7 @@ const {
     .replace('{location}', home.eventLocation),
   bodyClass = '',
   isHome = false,
+  navOverDark = false,
   mapsApi = false,
   mapsCallback = '',
 } = Astro.props;
@@ -87,7 +90,7 @@ const htmlLang = localeLang(locale);
   <body class:list={[bodyClass, isHome && 'home', !isHome && 'az-inner-page']}>
     <a href="#az-main" class="visually-hidden-focusable">{ui.skipToContent}</a>
     <div id="az-site">
-      <Header isHome={isHome} locale={locale} />
+      <Header isHome={isHome} navOverDark={navOverDark} locale={locale} />
       <main id="az-main">
         <slot />
       </main>

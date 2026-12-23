@@ -145,8 +145,8 @@ function preview(html, language) {
     language === 'ru'
       ? html.match(/Гостей в вашей группе:[\s\S]*?<b[^>]*>([^<]+)<\/b>/)
       : html.match(/Guests in your party:[\s\S]*?<b[^>]*>([^<]+)<\/b>/);
-  if (!greeting || !party) {
-    throw new Error('Rendered HTML is missing the greeting or guest-count line.');
+  if (!greeting) {
+    throw new Error('Rendered HTML is missing the greeting.');
   }
   const name = greeting[1]
     .replaceAll('&amp;', '&')
@@ -154,7 +154,7 @@ function preview(html, language) {
     .replaceAll('&gt;', '>')
     .replaceAll('&quot;', '"');
   const line = language === 'ru' ? `Здравствуйте, ${name}!` : `Hi ${name},`;
-  return { greeting: line, party: party[1] };
+  return { greeting: line, party: party ? party[1] : null };
 }
 
 function renderAll(recipients, outDir) {
@@ -166,7 +166,7 @@ function renderAll(recipients, outDir) {
       guestCount: recipient.guestCount,
     });
     const shown = preview(rendered.html, recipient.language);
-    if (shown.party !== String(recipient.guestCount)) {
+    if (shown.party != null && shown.party !== String(recipient.guestCount)) {
       throw new Error(
         `Guest count mismatch for ${recipient.email}: template says ${shown.party}, CSV says ${recipient.guestCount}.`,
       );
@@ -192,7 +192,7 @@ function printPlan(messages, skipped, replyTo, campaign) {
       `${i + 1}\t${message.email}\t${message.firstName}\t${message.language}\t${message.guestCount}\t${message.subject}`,
     );
     console.log(`   ${message.greeting}`);
-    console.log(`   Guests in your party: ${message.party}`);
+    if (message.party != null) console.log(`   Guests in your party: ${message.party}`);
   }
   console.log('---');
   console.log(`Campaign: ${campaign}`);

@@ -9,7 +9,7 @@
     { "href": "/itinerary/", "label": "Программа" },
     { "href": "/travel/", "label": "Дорога" },
     { "href": "/accomodation/", "label": "Жильё" },
-    { "href": "/things-to-do/", "label": "Досуг" },
+    { "href": "/photos/", "label": "Фото" },
     { "href": "/faq/", "label": "FAQ" },
     { "href": "/live/", "label": "Смотреть эфир" }
   ],

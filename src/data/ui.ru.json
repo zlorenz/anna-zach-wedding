@@ -31,6 +31,30 @@
     "mapFilterAria": "Фильтр мест на карте",
     "mapAria": "Места в Нячанге"
   },
+  "photos": {
+    "pageTitle": "Фото гостей",
+    "metaDescription": "Фотографии и видео гостей с праздника {name} в Нячанге.",
+    "lightboxLabel": "Просмотр фотографий и видео",
+    "close": "Закрыть",
+    "previous": "Предыдущее",
+    "next": "Следующее",
+    "sections": {
+      "rehearsalDinner": "До и после",
+      "arrivalsCeremony": "Прибытие и церемония",
+      "cocktailHour": "Коктейльный час",
+      "receptionDinner": "Свадебный ужин"
+    },
+    "videos": {
+      "preWeddingCall": "Звонок перед свадьбой",
+      "ceremonyVows": "Клятвы на церемонии",
+      "ceremonyKiss": "Поцелуй на церемонии",
+      "cocktailHour": "Коктейльный час",
+      "brunch": "Бранч",
+      "brunchH1": "Бранч",
+      "brunchH2": "Бранч",
+      "brunch2": "Бранч"
+    }
+  },
   "live": {
     "pageTitle": "Прямая трансляция",
     "metaDescription": "Прямая трансляция церемонии {name} — 5 декабря 2026, Нячанг, Вьетнам.",

@@ -6,10 +6,11 @@ import LanguageSwitcher from './LanguageSwitcher.astro';
 
 interface Props {
   isHome?: boolean;
+  navOverDark?: boolean;
   locale?: Locale;
 }
 
-const { isHome = false, locale = 'en' } = Astro.props;
+const { isHome = false, navOverDark = false, locale = 'en' } = Astro.props;
 const { site } = getContent(locale);
 const ui = getUi(locale);
 const currentPath = Astro.url.pathname;
@@ -32,14 +33,14 @@ const navBeforeSwitcher = navLinks.slice(0, -1);
       'navbar',
       'navbar-expand-md',
       'az-nav-scroll',
-      isHome && 'az-nav-over-dark',
+      (isHome || navOverDark) && 'az-nav-over-dark',
     ]}
   >
     <div class="container-fluid">
       <a class="navbar-brand" href={homeHref} rel="home">
         <img
           class="az-brand-symbol az-brand-symbol--nav"
-          src={isHome ? brandNavLight : brandNavDark}
+          src={isHome || navOverDark ? brandNavLight : brandNavDark}
           data-brand-dark={brandNavDark}
           data-brand-light={brandNavLight}
           alt={site.name}
