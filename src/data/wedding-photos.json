@@ -1,108 +1,6 @@
 {
   "sections": [
     {
-      "id": "rehearsalDinner",
-      "slug": "rehearsal-dinner-and-pre-wedding",
-      "photos": [
-        {
-          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-1.webp",
-          "width": 1286,
-          "height": 1800,
-          "name": "anna-and-zach-wedding-1.webp"
-        },
-        {
-          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2.webp",
-          "width": 1132,
-          "height": 1800,
-          "name": "anna-and-zach-wedding-2.webp"
-        },
-        {
-          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2A.webp",
-          "width": 1800,
-          "height": 1277,
-          "name": "anna-and-zach-wedding-2A.webp"
-        },
-        {
-          "type": "video",
-          "id": "brunchH1",
-          "file": "videos/wedding/brunch-h1.mp4",
-          "poster": "videos/wedding/brunch-h1.jpg",
-          "width": 1920,
-          "height": 1080,
-          "name": "brunch-h1.mp4"
-        },
-        {
-          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2B.webp",
-          "width": 1800,
-          "height": 1446,
-          "name": "anna-and-zach-wedding-2B.webp"
-        },
-        {
-          "type": "video",
-          "id": "brunch",
-          "file": "videos/wedding/brunch-1.mp4",
-          "poster": "videos/wedding/brunch-1.jpg",
-          "width": 1080,
-          "height": 1650,
-          "name": "brunch-1.mp4"
-        },
-        {
-          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2C.webp",
-          "width": 1800,
-          "height": 1484,
-          "name": "anna-and-zach-wedding-2C.webp"
-        },
-        {
-          "type": "video",
-          "id": "brunchH2",
-          "file": "videos/wedding/brunch-h2.mp4",
-          "poster": "videos/wedding/brunch-h2.jpg",
-          "width": 1920,
-          "height": 1080,
-          "name": "brunch-h2.mp4"
-        },
-        {
-          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-3.webp",
-          "width": 1394,
-          "height": 1800,
-          "name": "anna-and-zach-wedding-3.webp"
-        },
-        {
-          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-4.webp",
-          "width": 1800,
-          "height": 1350,
-          "name": "anna-and-zach-wedding-4.webp"
-        },
-        {
-          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-5.webp",
-          "width": 1800,
-          "height": 1410,
-          "name": "anna-and-zach-wedding-5.webp"
-        },
-        {
-          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-6.webp",
-          "width": 1800,
-          "height": 1320,
-          "name": "anna-and-zach-wedding-6.webp"
-        },
-        {
-          "type": "video",
-          "id": "brunch2",
-          "file": "videos/wedding/brunch-2.mp4",
-          "poster": "videos/wedding/brunch-2.jpg",
-          "width": 1080,
-          "height": 1440,
-          "name": "brunch-2.mp4"
-        },
-        {
-          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-7.webp",
-          "width": 1226,
-          "height": 1800,
-          "name": "anna-and-zach-wedding-7.webp"
-        }
-      ]
-    },
-    {
       "id": "arrivalsCeremony",
       "slug": "arrivals-and-ceremony",
       "photos": [
@@ -552,6 +450,108 @@
           "width": 854,
           "height": 1107,
           "name": "anna-and-zach-wedding-70.webp"
+        }
+      ]
+    },
+    {
+      "id": "rehearsalDinner",
+      "slug": "rehearsal-dinner-and-pre-wedding",
+      "photos": [
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-1.webp",
+          "width": 1286,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-1.webp"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2.webp",
+          "width": 1132,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-2.webp"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2A.webp",
+          "width": 1800,
+          "height": 1277,
+          "name": "anna-and-zach-wedding-2A.webp"
+        },
+        {
+          "type": "video",
+          "id": "brunchH1",
+          "file": "videos/wedding/brunch-h1.mp4",
+          "poster": "videos/wedding/brunch-h1.jpg",
+          "width": 1920,
+          "height": 1080,
+          "name": "brunch-h1.mp4"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2B.webp",
+          "width": 1800,
+          "height": 1446,
+          "name": "anna-and-zach-wedding-2B.webp"
+        },
+        {
+          "type": "video",
+          "id": "brunch",
+          "file": "videos/wedding/brunch-1.mp4",
+          "poster": "videos/wedding/brunch-1.jpg",
+          "width": 1080,
+          "height": 1650,
+          "name": "brunch-1.mp4"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-2C.webp",
+          "width": 1800,
+          "height": 1484,
+          "name": "anna-and-zach-wedding-2C.webp"
+        },
+        {
+          "type": "video",
+          "id": "brunchH2",
+          "file": "videos/wedding/brunch-h2.mp4",
+          "poster": "videos/wedding/brunch-h2.jpg",
+          "width": 1920,
+          "height": 1080,
+          "name": "brunch-h2.mp4"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-3.webp",
+          "width": 1394,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-3.webp"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-4.webp",
+          "width": 1800,
+          "height": 1350,
+          "name": "anna-and-zach-wedding-4.webp"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-5.webp",
+          "width": 1800,
+          "height": 1410,
+          "name": "anna-and-zach-wedding-5.webp"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-6.webp",
+          "width": 1800,
+          "height": 1320,
+          "name": "anna-and-zach-wedding-6.webp"
+        },
+        {
+          "type": "video",
+          "id": "brunch2",
+          "file": "videos/wedding/brunch-2.mp4",
+          "poster": "videos/wedding/brunch-2.jpg",
+          "width": 1080,
+          "height": 1440,
+          "name": "brunch-2.mp4"
+        },
+        {
+          "file": "photos/wedding/rehearsal-dinner-and-pre-wedding/anna-and-zach-wedding-7.webp",
+          "width": 1226,
+          "height": 1800,
+          "name": "anna-and-zach-wedding-7.webp"
         }
       ]
     }

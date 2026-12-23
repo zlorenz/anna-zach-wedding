@@ -288,7 +288,9 @@
     imgEl.hidden = false;
     stopLightboxVideo();
     syncGridVideos();
-    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+    if (lastFocus && typeof lastFocus.focus === 'function') {
+      lastFocus.focus({ preventScroll: true, focusVisible: false });
+    }
   }
 
   document.querySelectorAll('[data-az-photos-open]').forEach(function (btn) {
