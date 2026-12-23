@@ -5365,6 +5365,7 @@ body.page-photos .az-back-to-top:focus-visible {
 }
 
 .az-photos-masonry__item {
+  position: relative;
   display: block;
   width: 100%;
   margin: 0;
@@ -5385,6 +5386,24 @@ body.page-photos .az-back-to-top:focus-visible {
   transition: transform 420ms ease, filter 420ms ease;
 }
 
+.az-photos-masonry__item video {
+  object-fit: cover;
+  background: color-mix(in srgb, var(--az-heading) 82%, black);
+}
+
+.az-photos-masonry__item video::cue,
+.az-photos-lightbox__video::cue {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.az-photos-masonry__item video::-webkit-media-text-track-container,
+.az-photos-lightbox__video::-webkit-media-text-track-container,
+.az-photos-masonry__item video::-webkit-media-text-track-display,
+.az-photos-lightbox__video::-webkit-media-text-track-display {
+  display: none !important;
+}
+
 .az-photos-masonry__item:hover img,
 .az-photos-masonry__item:focus-visible img,
 .az-photos-masonry__item:hover video,
@@ -5396,6 +5415,63 @@ body.page-photos .az-back-to-top:focus-visible {
 .az-photos-masonry__item:focus-visible {
   outline: 2px solid var(--az-accent);
   outline-offset: 3px;
+}
+
+.az-photos-masonry__badge {
+  position: absolute;
+  left: 0.55rem;
+  bottom: 0.55rem;
+  z-index: 1;
+  width: 1.55rem;
+  height: 1.55rem;
+  color: var(--az-surface);
+  pointer-events: none;
+  filter: drop-shadow(0 0.08rem 0.28rem rgb(18 14 12 / 0.55));
+  opacity: 0.92;
+  transition: opacity 280ms ease;
+}
+
+.az-photos-masonry__badge svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.az-photos-masonry__badge-track,
+.az-photos-masonry__badge-ring {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.35;
+}
+
+.az-photos-masonry__badge-track {
+  opacity: 0.42;
+}
+
+.az-photos-masonry__badge-ring {
+  stroke-linecap: round;
+  stroke-dasharray: 22 62;
+  opacity: 0;
+  transform-origin: 16px 16px;
+}
+
+.az-photos-masonry__badge-play {
+  fill: currentColor;
+}
+
+.az-photos-masonry__item--video.is-loading .az-photos-masonry__badge-ring {
+  opacity: 0.95;
+  animation: az-photos-badge-spin 0.95s linear infinite;
+}
+
+.az-photos-masonry__item--video.is-playing .az-photos-masonry__badge {
+  opacity: 0;
+}
+
+@keyframes az-photos-badge-spin {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 html[lang="ru"] .az-photos__title {
@@ -5543,6 +5619,13 @@ body.az-photos-lightbox-open {
     letter-spacing: 0.14em;
   }
 
+  .az-photos-masonry__badge {
+    left: 0.45rem;
+    bottom: 0.45rem;
+    width: 1.4rem;
+    height: 1.4rem;
+  }
+
   .az-photos-lightbox__nav--prev {
     left: 0.35rem;
   }
@@ -5555,9 +5638,15 @@ body.az-photos-lightbox-open {
 @media (prefers-reduced-motion: reduce) {
   .az-photos-masonry__item img,
   .az-photos-masonry__item video,
+  .az-photos-masonry__badge,
   .az-photos-lightbox__close,
   .az-photos-lightbox__nav {
     transition: none;
+  }
+
+  .az-photos-masonry__item--video.is-loading .az-photos-masonry__badge-ring {
+    animation: none;
+    stroke-dasharray: none;
   }
 
   .az-photos-lightbox__close:hover {

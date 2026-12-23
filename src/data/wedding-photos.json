@@ -503,28 +503,43 @@
           "name": "anna-and-zach-wedding-64.webp"
         },
         {
+          "type": "video",
+          "id": "flowerToss",
+          "file": "videos/wedding/flower-toss.mp4",
+          "poster": "videos/wedding/flower-toss.jpg",
+          "width": 1080,
+          "height": 1650,
+          "name": "flower-toss.mp4"
+        },
+        {
+          "type": "video",
+          "id": "flowerTossH",
+          "file": "videos/wedding/flower-toss-h.mp4",
+          "poster": "videos/wedding/flower-toss-h.jpg",
+          "width": 1920,
+          "height": 1080,
+          "name": "flower-toss-h.mp4"
+        },
+        {
           "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-65.webp",
           "width": 1591,
           "height": 1800,
           "name": "anna-and-zach-wedding-65.webp"
         },
         {
-          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-66.webp",
-          "width": 854,
-          "height": 1067,
-          "name": "anna-and-zach-wedding-66.webp"
+          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-66A.webp",
+          "width": 1800,
+          "height": 840,
+          "name": "anna-and-zach-wedding-66A.webp"
         },
         {
-          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-67.webp",
-          "width": 854,
-          "height": 1067,
-          "name": "anna-and-zach-wedding-67.webp"
-        },
-        {
-          "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-68.webp",
-          "width": 854,
-          "height": 1067,
-          "name": "anna-and-zach-wedding-68.webp"
+          "type": "video",
+          "id": "poolSplash",
+          "file": "videos/wedding/pool-splash.mp4",
+          "poster": "videos/wedding/pool-splash.jpg",
+          "width": 1920,
+          "height": 1080,
+          "name": "pool-splash.mp4"
         },
         {
           "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-69.webp",
