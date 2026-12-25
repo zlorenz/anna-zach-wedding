@@ -11,7 +11,7 @@
     { "href": "/accomodation/", "label": "Жильё" },
     { "href": "/photos/", "label": "Фото" },
     { "href": "/faq/", "label": "FAQ" },
-    { "href": "/live/", "label": "Смотреть эфир" }
+    { "href": "/live/", "label": "Смотреть" }
   ],
   "brandNavDark": "/assets/brand/initials-symbol-dark.png",
   "brandNavLight": "/assets/brand/initials-symbol-light.png",

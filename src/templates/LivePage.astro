@@ -11,8 +11,7 @@ const locale = Astro.props.locale ?? 'en';
 const { site } = getContent(locale);
 const ui = getUi(locale);
 const live = ui.live;
-const youtubeUrl = 'https://www.youtube.com/live/dFX-JHK7L_I';
-const embedUrl = 'https://www.youtube-nocookie.com/embed/dFX-JHK7L_I?rel=0';
+const embedUrl = 'https://www.youtube-nocookie.com/embed/juGoeJGp8v4?rel=0';
 ---
 
 <BaseLayout
@@ -36,34 +35,6 @@ const embedUrl = 'https://www.youtube-nocookie.com/embed/dFX-JHK7L_I?rel=0';
           allowfullscreen
           referrerpolicy="strict-origin-when-cross-origin"
         ></iframe>
-      </div>
-
-      <div class="az-live__actions">
-        <p class="az-live__waiting">{live.waitingNote}</p>
-        <a class="btn btn-outline-dark" href={youtubeUrl} target="_blank" rel="noopener noreferrer">
-          {live.watchOnYoutube}
-        </a>
-      </div>
-
-      <div class="az-live__times">
-        <ul class="az-live__zones">
-          {
-            live.zones.map((zone) => (
-              <li class="az-live__zone">
-                <p class="az-live__place">{zone.place}</p>
-                <p class="az-live__zone-name">{zone.zone}</p>
-                <p class="az-live__ceremony">
-                  <span class="az-live__time">{zone.ceremony}</span>
-                  <span class="az-live__time-label">{live.dateLabel}</span>
-                </p>
-                <p class="az-live__stream">
-                  <span class="az-live__time-label">{live.streamLabel}</span>
-                  <span>{zone.stream}</span>
-                </p>
-              </li>
-            ))
-          }
-        </ul>
       </div>
     </div>
   </section>

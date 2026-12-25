@@ -11,7 +11,7 @@
     { "href": "/accomodation/", "label": "Accomodation" },
     { "href": "/photos/", "label": "Photos" },
     { "href": "/faq/", "label": "FAQ" },
-    { "href": "/live/", "label": "Watch Live" }
+    { "href": "/live/", "label": "Watch" }
   ],
   "brandNavDark": "/assets/brand/initials-symbol-dark.png",
   "brandNavLight": "/assets/brand/initials-symbol-light.png",
