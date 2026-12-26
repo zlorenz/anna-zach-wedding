@@ -377,6 +377,15 @@
           "name": "anna-and-zach-wedding-58.webp"
         },
         {
+          "type": "video",
+          "id": "dancingH1",
+          "file": "videos/wedding/dancing-h1.mp4",
+          "poster": "videos/wedding/dancing-h1.jpg",
+          "width": 1920,
+          "height": 1080,
+          "name": "dancing-h1.mp4"
+        },
+        {
           "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-58A.webp",
           "width": 1280,
           "height": 822,
@@ -441,6 +450,15 @@
           "width": 1920,
           "height": 1080,
           "name": "bridesmaid-games.mp4"
+        },
+        {
+          "type": "video",
+          "id": "bridesmaidGamesBottle",
+          "file": "videos/wedding/bridesmaid-games-bottle.mp4",
+          "poster": "videos/wedding/bridesmaid-games-bottle.jpg",
+          "width": 1080,
+          "height": 1440,
+          "name": "bridesmaid-games-bottle.mp4"
         },
         {
           "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-66A.webp",
