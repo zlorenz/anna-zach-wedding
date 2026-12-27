@@ -398,6 +398,15 @@
           "name": "anna-and-zach-wedding-59.webp"
         },
         {
+          "type": "video",
+          "id": "dancingV3",
+          "file": "videos/wedding/dancing-v3.mp4",
+          "poster": "videos/wedding/dancing-v3.jpg",
+          "width": 1080,
+          "height": 1350,
+          "name": "dancing-v3.mp4"
+        },
+        {
           "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-60.webp",
           "width": 1800,
           "height": 1200,
