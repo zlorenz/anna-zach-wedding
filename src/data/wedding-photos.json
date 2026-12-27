@@ -394,7 +394,7 @@
         {
           "type": "video",
           "id": "dancingV2",
-          "file": "videos/wedding/dancing-v2.mp4",
+          "file": "videos/wedding/dancing-v2.mp4?v=1",
           "poster": "videos/wedding/dancing-v2.jpg",
           "width": 1080,
           "height": 1440,
@@ -403,7 +403,7 @@
         {
           "type": "video",
           "id": "dancingV4",
-          "file": "videos/wedding/dancing-v4.mp4",
+          "file": "videos/wedding/dancing-v4.mp4?v=1",
           "poster": "videos/wedding/dancing-v4.jpg",
           "width": 1080,
           "height": 1350,
