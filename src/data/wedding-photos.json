@@ -392,6 +392,24 @@
           "name": "anna-and-zach-wedding-58A.webp"
         },
         {
+          "type": "video",
+          "id": "dancingV2",
+          "file": "videos/wedding/dancing-v2.mp4",
+          "poster": "videos/wedding/dancing-v2.jpg",
+          "width": 1080,
+          "height": 1440,
+          "name": "dancing-v2.mp4"
+        },
+        {
+          "type": "video",
+          "id": "dancingV4",
+          "file": "videos/wedding/dancing-v4.mp4",
+          "poster": "videos/wedding/dancing-v4.jpg",
+          "width": 1080,
+          "height": 1350,
+          "name": "dancing-v4.mp4"
+        },
+        {
           "file": "photos/wedding/reception-dinner/anna-and-zach-wedding-59.webp",
           "width": 1800,
           "height": 1313,
